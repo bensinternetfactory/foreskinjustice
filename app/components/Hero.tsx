@@ -99,7 +99,7 @@ export function Hero() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.8 }}
-        className="absolute bottom-0 left-0 right-0 border-t border-white/10 bg-slate-900/80 backdrop-blur-sm"
+        className="absolute bottom-0 left-0 right-0 hidden border-t border-white/10 bg-slate-900/80 backdrop-blur-sm md:block"
       >
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-8 px-6 py-6 md:justify-between">
           <div className="text-center">
