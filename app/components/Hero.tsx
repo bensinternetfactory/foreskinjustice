@@ -25,7 +25,7 @@ export function Hero({ onCtaClick }: HeroProps) {
           transition={{ duration: 0.6 }}
           className="font-serif text-4xl font-bold leading-tight text-white md:text-5xl lg:text-6xl"
         >
-          They Took Your Foreskin. We'll Take Their Money.
+          They Took Your Foreskin. We&apos;ll Take Their Money.
         </motion.h1>
 
         <motion.p
@@ -35,8 +35,8 @@ export function Hero({ onCtaClick }: HeroProps) {
           className="mt-6 text-lg leading-relaxed text-white/70 md:text-xl"
         >
           You were strapped down. You screamed. And someone cut off 20,000 nerve endings
-          from your body—without your permission. Your foreskin wasn't a birth defect.
-          It was stolen. Now it's time to hold them accountable.
+          from your body—without your permission. Your foreskin wasn&apos;t a birth defect.
+          It was stolen. Now it&apos;s time to hold them accountable.
         </motion.p>
 
         <motion.button
@@ -46,7 +46,7 @@ export function Hero({ onCtaClick }: HeroProps) {
           onClick={onCtaClick}
           className="mt-8 rounded-full bg-accent px-8 py-4 text-lg font-semibold text-white transition-colors hover:bg-accent-hover focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2 focus:ring-offset-primary"
         >
-          Get What You're Owed
+          Get What You&apos;re Owed
         </motion.button>
       </div>
 
