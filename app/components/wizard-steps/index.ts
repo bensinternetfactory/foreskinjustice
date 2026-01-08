@@ -1,11 +1,11 @@
 export const inputStyles =
-  "w-full h-14 rounded-2xl bg-white/10 px-5 text-lg text-white placeholder-white/40 outline-none ring-2 ring-transparent transition-all focus:bg-white/15 focus:ring-accent";
+  "w-full h-14 rounded-lg border border-slate-300 bg-white px-5 text-lg text-slate-900 placeholder-slate-400 outline-none transition-all focus:border-slate-900 focus:ring-1 focus:ring-slate-900";
 
 export const selectOptionStyles =
-  "w-full h-14 rounded-2xl bg-white/10 px-5 text-left text-lg text-white transition-all hover:bg-white/15 focus:outline-none focus:ring-2 focus:ring-accent";
+  "w-full h-14 rounded-lg border border-slate-200 bg-white px-5 text-left text-lg text-slate-900 transition-all hover:border-slate-400 focus:outline-none focus:ring-2 focus:ring-slate-900";
 
 export const selectedOptionStyles =
-  "w-full h-14 rounded-2xl bg-accent px-5 text-left text-lg text-white";
+  "w-full h-14 rounded-lg border-2 border-slate-900 bg-slate-900 px-5 text-left text-lg text-white";
 
 export { StepAge } from "./StepAge";
 export { StepCircumcisionAge } from "./StepCircumcisionAge";

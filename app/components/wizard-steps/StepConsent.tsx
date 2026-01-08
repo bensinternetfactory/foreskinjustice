@@ -23,7 +23,7 @@ export function StepConsent({ value, onChange, onAutoAdvance }: StepConsentProps
 
   return (
     <div className="space-y-6">
-      <h2 className="font-serif text-2xl font-bold text-white md:text-3xl">
+      <h2 className="font-serif text-2xl font-bold text-slate-900 md:text-3xl">
         Did you consent to the procedure?
       </h2>
       <div className="space-y-3">

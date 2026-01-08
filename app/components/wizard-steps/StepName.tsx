@@ -10,7 +10,7 @@ interface StepNameProps {
 export function StepName({ value, onChange }: StepNameProps) {
   return (
     <div className="space-y-6">
-      <h2 className="font-serif text-2xl font-bold text-white md:text-3xl">
+      <h2 className="font-serif text-2xl font-bold text-slate-900 md:text-3xl">
         What&apos;s your full name?
       </h2>
       <input

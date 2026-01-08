@@ -1,21 +1,15 @@
-"use client";
-
-import { useState } from "react";
 import { Hero } from "./components/Hero";
 import { WhyUs } from "./components/WhyUs";
-import { IntakeWizard } from "./components/IntakeWizard";
+import { Process } from "./components/Process";
+import { CtaBanner } from "./components/CtaBanner";
 
 export default function Home() {
-  const [isWizardOpen, setIsWizardOpen] = useState(false);
-
   return (
     <main>
-      <Hero onCtaClick={() => setIsWizardOpen(true)} />
+      <Hero />
       <WhyUs />
-      <IntakeWizard
-        isOpen={isWizardOpen}
-        onClose={() => setIsWizardOpen(false)}
-      />
+      <Process />
+      <CtaBanner />
     </main>
   );
 }

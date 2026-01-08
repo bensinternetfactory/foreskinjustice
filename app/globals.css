@@ -2,10 +2,10 @@
 
 :root {
   --color-primary: #0f172a;
-  --color-accent: #14b8a6;
-  --color-accent-hover: #0d9488;
-  --background: #0f172a;
-  --foreground: #ffffff;
+  --color-accent: #f59e0b;
+  --color-accent-hover: #d97706;
+  --background: #ffffff;
+  --foreground: #0f172a;
 }
 
 @theme inline {
@@ -16,6 +16,10 @@
   --color-accent-hover: var(--color-accent-hover);
   --font-sans: var(--font-inter);
   --font-serif: var(--font-playfair);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
