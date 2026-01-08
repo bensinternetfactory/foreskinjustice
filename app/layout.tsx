@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     siteName: "Foreskin Justice",
     images: [
       {
-        url: "/preview.png",
+        url: "https://foreskinjustice.com/preview.png",
         width: 1200,
         height: 630,
         alt: "Foreskin Justice - Fighting for bodily autonomy",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     title: "Foreskin Justice | Bodily Autonomy Law Firm",
     description:
       "They took your foreskin without consent. We'll make them pay. Free case evaluation.",
-    images: ["/preview.png"],
+    images: ["https://foreskinjustice.com/preview.png"],
   },
 };
 
