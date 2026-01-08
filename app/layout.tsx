@@ -23,7 +23,33 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   title: "Foreskin Justice | Bodily Autonomy Law Firm",
-  description: "Fighting for victims of non-consensual circumcision. Free consultation.",
+  description:
+    "They took your foreskin without consent. We'll make them pay. Free case evaluation for victims of non-consensual circumcision.",
+  metadataBase: new URL("https://foreskinjustice.com"),
+  openGraph: {
+    title: "Foreskin Justice | Bodily Autonomy Law Firm",
+    description:
+      "They took your foreskin without consent. We'll make them pay. Free case evaluation for victims of non-consensual circumcision.",
+    url: "https://foreskinjustice.com",
+    siteName: "Foreskin Justice",
+    images: [
+      {
+        url: "/preview.png",
+        width: 1200,
+        height: 630,
+        alt: "Foreskin Justice - Fighting for bodily autonomy",
+      },
+    ],
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Foreskin Justice | Bodily Autonomy Law Firm",
+    description:
+      "They took your foreskin without consent. We'll make them pay. Free case evaluation.",
+    images: ["/preview.png"],
+  },
 };
 
 export default function RootLayout({
