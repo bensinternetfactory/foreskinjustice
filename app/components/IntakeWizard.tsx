@@ -12,6 +12,7 @@ import {
   StepName,
   StepEmail,
 } from "./wizard-steps";
+import { ConfirmationScreen } from "./ConfirmationScreen";
 
 interface IntakeWizardProps {
   isOpen: boolean;
@@ -248,9 +249,7 @@ export function IntakeWizard({ isOpen, onClose }: IntakeWizardProps) {
                 </div>
               </>
             ) : (
-              <div className="flex flex-1 items-center justify-center p-6">
-                <p className="text-white">Submitted! Case ID: {caseId}</p>
-              </div>
+              <ConfirmationScreen caseId={caseId} onClose={handleClose} />
             )}
           </motion.div>
         </motion.div>
