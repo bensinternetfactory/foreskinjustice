@@ -2,14 +2,18 @@
 
 import { useState } from "react";
 import { Hero } from "./components/Hero";
+import { IntakeWizard } from "./components/IntakeWizard";
 
 export default function Home() {
-  // eslint-disable-next-line @typescript-eslint/no-unused-vars -- Used in Task 3 for IntakeWizard
   const [isWizardOpen, setIsWizardOpen] = useState(false);
 
   return (
     <main>
       <Hero onCtaClick={() => setIsWizardOpen(true)} />
+      <IntakeWizard
+        isOpen={isWizardOpen}
+        onClose={() => setIsWizardOpen(false)}
+      />
     </main>
   );
 }
