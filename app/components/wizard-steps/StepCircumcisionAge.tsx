@@ -13,7 +13,7 @@ const options = [
   "Child (2-12 years)",
   "Teenager (13-17 years)",
   "Adult (18+)",
-  "I don&apos;t know",
+  "I don't know",
 ];
 
 export function StepCircumcisionAge({ value, onChange, onAutoAdvance }: StepCircumcisionAgeProps) {
